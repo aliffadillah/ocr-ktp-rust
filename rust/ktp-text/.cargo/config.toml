@@ -1,0 +1,5 @@
+# `cases.jsonl` was recorded with the clock fixed at this moment (14 November 2023): the
+# century of a two-digit birth year depends on today's date. Applies to commands run in
+# this folder only; the server reads the real clock.
+[env]
+RUST_ANYTHING_NOW_MS = "1700000000000"

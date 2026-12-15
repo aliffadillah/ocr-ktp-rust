@@ -1,0 +1,6 @@
+# Only the Rust sources and the ONNX models go into the image.
+*
+!rust/app
+!rust/ktp-text
+!model_onnx
+rust/*/target

@@ -1,0 +1,27 @@
+[package]
+name = "ktp-ocr"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.100"
+publish = false
+description = "Reads the fields of an Indonesian identity card (KTP) from a photo, over HTTP"
+
+[[bin]]
+name = "ktp-ocr"
+path = "src/main.rs"
+
+[dependencies]
+axum = { version = "0.8", features = ["multipart"] }
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread", "signal"] }
+anyhow = "1.0.105"
+serde_json = { version = "1.0.157", features = ["preserve_order"] }
+percent-encoding = "2.3.2"
+serde = { version = "1.0.230", features = ["derive"] }
+ort = "2.0.0-rc.15"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png", "webp", "bmp", "gif", "tiff", "pnm"] }
+ktp-text = { path = "../ktp-text" }
+
+[lints.clippy]
+all = { level = "warn", priority = -1 }
+
+[workspace]

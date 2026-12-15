@@ -1,0 +1,20 @@
+# rahasia
+.env
+.env.*
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# foto KTP asli
+samples/
+
+# Rust
+target/
+
+# rekaman jawaban server Python: memuat foto dan isi KTP asli
+rust/app-cases/
+
+# model
+model_onnx/
